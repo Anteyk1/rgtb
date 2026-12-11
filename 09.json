@@ -1,0 +1,1556 @@
+[
+  {
+    "specialization": "QA",
+    "question_text": "В тесте ответа API проверяется не только отдельное значение, но и соответствие структуры тела заранее заданной JSON-схеме. Как называется такая проверка?",
+    "answers": [
+      "Валидация схемы",
+      "Ресурс не найден",
+      "Проверка авторизации",
+      "Внутренняя ошибка сервера"
+    ],
+    "right_answer": "Валидация схемы",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какое понятие описано в формулировке: «проверка того, что пользователь не может выполнить запрещённое действие»?",
+    "answers": [
+      "Проверка авторизации",
+      "Ресурс не найден",
+      "Внутренняя ошибка сервера",
+      "Валидация схемы"
+    ],
+    "right_answer": "Проверка авторизации",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какой термин соответствует описанию: «проверка ввода некорректных и неожиданных значений»?",
+    "answers": [
+      "Тестирование по требованиям",
+      "Негативное тестирование",
+      "Позитивное тестирование",
+      "Пользовательский сценарий"
+    ],
+    "right_answer": "Негативное тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Как в профессиональной терминологии называется следующее: «проверка типичного правильного пользовательского сценария»?",
+    "answers": [
+      "Позитивное тестирование",
+      "Пользовательский сценарий",
+      "Тестирование по требованиям",
+      "Негативное тестирование"
+    ],
+    "right_answer": "Позитивное тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Выберите термин, которому соответствует определение: «набор действий, воспроизводящий последовательность работы пользователя».",
+    "answers": [
+      "Тестирование по требованиям",
+      "Позитивное тестирование",
+      "Пользовательский сценарий",
+      "Негативное тестирование"
+    ],
+    "right_answer": "Пользовательский сценарий",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какое понятие описано в формулировке: «подход, при котором тесты строятся на основе требований»?",
+    "answers": [
+      "Пользовательский сценарий",
+      "Сессионное исследовательское тестирование",
+      "Тестирование по требованиям",
+      "Позитивное тестирование"
+    ],
+    "right_answer": "Тестирование по требованиям",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Как называется подход к исследовательскому тестированию, при котором проверки организованы в ограниченные по времени сессии с заранее заданной миссией?",
+    "answers": [
+      "Тестирование по требованиям",
+      "Пользовательский сценарий",
+      "Сессионное исследовательское тестирование",
+      "Повторно открытый дефект"
+    ],
+    "right_answer": "Сессионное исследовательское тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Как в профессиональной терминологии называется следующее: «дефект, который был обнаружен повторно после исправления»?",
+    "answers": [
+      "Отчёт о тестировании",
+      "Сессионное исследовательское тестирование",
+      "Повторно открытый дефект",
+      "Тестирование по требованиям"
+    ],
+    "right_answer": "Повторно открытый дефект",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Выберите термин, которому соответствует определение: «документ с результатами проведённого тестирования».",
+    "answers": [
+      "Триаж дефектов",
+      "Отчёт о тестировании",
+      "Повторно открытый дефект",
+      "Сессионное исследовательское тестирование"
+    ],
+    "right_answer": "Отчёт о тестировании",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Несколько участников команды совместно рассматривают новые дефекты, уточняют их серьёзность, приоритет, воспроизводимость и дальнейшие действия. Как называется процесс?",
+    "answers": [
+      "Повторно открытый дефект",
+      "Отчёт о тестировании",
+      "Триаж дефектов",
+      "Бета-тестирование"
+    ],
+    "right_answer": "Триаж дефектов",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какой термин соответствует описанию: «тестирование нового функционала до общего релиза ограниченной группой пользователей»?",
+    "answers": [
+      "Триаж дефектов",
+      "Бета-тестирование",
+      "Альфа-тестирование",
+      "Отчёт о тестировании"
+    ],
+    "right_answer": "Бета-тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Как в профессиональной терминологии называется следующее: «тестирование продукта внутри команды до передачи внешним пользователям»?",
+    "answers": [
+      "Анализ тестируемости",
+      "Альфа-тестирование",
+      "Бета-тестирование",
+      "Триаж дефектов"
+    ],
+    "right_answer": "Альфа-тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Выберите термин, которому соответствует определение: «процесс проверки требований на тестируемость».",
+    "answers": [
+      "Бета-тестирование",
+      "Визуальное тестирование",
+      "Анализ тестируемости",
+      "Альфа-тестирование"
+    ],
+    "right_answer": "Анализ тестируемости",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какое понятие описано в формулировке: «проверка соответствия интерфейса макету и дизайн-системе»?",
+    "answers": [
+      "Сравнение изображений",
+      "Альфа-тестирование",
+      "Визуальное тестирование",
+      "Анализ тестируемости"
+    ],
+    "right_answer": "Визуальное тестирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Какой термин соответствует описанию: «инструмент для сравнения скриншотов интерфейса»?",
+    "answers": [
+      "Анализ тестируемости",
+      "Тестирование на реальных устройствах",
+      "Сравнение изображений",
+      "Визуальное тестирование"
+    ],
+    "right_answer": "Сравнение изображений",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Тестировщик проверяет приложение на физических смартфонах разных производителей, а не только в виртуальной среде. Как называется такой подход?",
+    "answers": [
+      "Тестирование на реальных устройствах",
+      "Эмулятор",
+      "Визуальное тестирование",
+      "Сравнение изображений"
+    ],
+    "right_answer": "Тестирование на реальных устройствах",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "QA",
+    "question_text": "Выберите термин, которому соответствует определение: «имитация мобильного устройства в программной среде».",
+    "answers": [
+      "Тестирование на реальных устройствах",
+      "Визуальное тестирование",
+      "Сравнение изображений",
+      "Эмулятор"
+    ],
+    "right_answer": "Эмулятор",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какую часть приложения обычно реализует backend-разработчик?",
+    "answers": [
+      "Клиент",
+      "Сервер",
+      "Серверную логику и работу с данными",
+      "Клиент-серверная архитектура"
+    ],
+    "right_answer": "Серверную логику и работу с данными",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «компьютер или программа, предоставляющая сервис клиентам»?",
+    "answers": [
+      "Сервер",
+      "Клиент-серверная архитектура",
+      "Серверную логику и работу с данными",
+      "Клиент"
+    ],
+    "right_answer": "Сервер",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «программа или устройство, запрашивающее данные у сервера»?",
+    "answers": [
+      "Клиент-серверная архитектура",
+      "Серверную логику и работу с данными",
+      "Клиент",
+      "Сервер"
+    ],
+    "right_answer": "Клиент",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «архитектурный подход, при котором клиент и сервер обмениваются запросами и ответами»?",
+    "answers": [
+      "Сервер",
+      "Клиент-серверная архитектура",
+      "HTTP",
+      "Клиент"
+    ],
+    "right_answer": "Клиент-серверная архитектура",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «протокол передачи гипертекста».",
+    "answers": [
+      "HTTP",
+      "HTTPS",
+      "Клиент",
+      "Клиент-серверная архитектура"
+    ],
+    "right_answer": "HTTP",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «защищённая версия HTTP с шифрованием транспортного соединения»?",
+    "answers": [
+      "HTTP",
+      "Клиент-серверная архитектура",
+      "HTTPS",
+      "Клиент"
+    ],
+    "right_answer": "HTTPS",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Клиент запрашивает представление ресурса и не должен изменять его состояние. Какой HTTP-метод обычно используют для такого запроса?",
+    "answers": [
+      "PATCH",
+      "PUT",
+      "GET",
+      "POST"
+    ],
+    "right_answer": "GET",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «метод HTTP, обычно используемый для создания ресурса»?",
+    "answers": [
+      "PUT",
+      "GET",
+      "POST",
+      "PATCH"
+    ],
+    "right_answer": "POST",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Клиент отправляет полное представление ресурса для создания или полной замены его состояния по известному URI. Какой HTTP-метод соответствует такой семантике?",
+    "answers": [
+      "PATCH",
+      "GET",
+      "POST",
+      "PUT"
+    ],
+    "right_answer": "PUT",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Клиент изменяет только несколько полей существующего ресурса, не отправляя его полное представление. Какой HTTP-метод обычно используют?",
+    "answers": [
+      "DELETE",
+      "POST",
+      "PUT",
+      "PATCH"
+    ],
+    "right_answer": "PATCH",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «метод HTTP для удаления ресурса»?",
+    "answers": [
+      "PUT",
+      "DELETE",
+      "POST",
+      "GET"
+    ],
+    "right_answer": "DELETE",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой класс HTTP-статусов обозначает успешные запросы?",
+    "answers": [
+      "4xx",
+      "2xx",
+      "5xx",
+      "3xx"
+    ],
+    "right_answer": "2xx",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Сервер успешно создал ресурс в ответ на запрос и возвращает ссылку на него в заголовке Location. Какой HTTP-статус наиболее уместен?",
+    "answers": [
+      "204 No Content",
+      "200 OK",
+      "201 Created",
+      "202 Accepted"
+    ],
+    "right_answer": "201 Created",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой HTTP-статус означает отсутствие содержимого в ответе?",
+    "answers": [
+      "200 OK",
+      "201 Created",
+      "202 Accepted",
+      "204 No Content"
+    ],
+    "right_answer": "204 No Content",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой HTTP-статус обычно означает некорректный запрос?",
+    "answers": [
+      "400 Bad Request",
+      "409 Conflict",
+      "422 Unprocessable Content",
+      "404 Not Found"
+    ],
+    "right_answer": "400 Bad Request",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Сервер не может обработать запрос, потому что клиент не предоставил действительные данные аутентификации. Какой HTTP-статус должен быть возвращён?",
+    "answers": [
+      "401 Unauthorized",
+      "407 Proxy Authentication Required",
+      "403 Forbidden",
+      "511 Network Authentication Required"
+    ],
+    "right_answer": "401 Unauthorized",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Пользователь успешно аутентифицирован, но у него нет прав на запрошенную операцию. Какой HTTP-статус соответствует ситуации?",
+    "answers": [
+      "405 Method Not Allowed",
+      "403 Forbidden",
+      "401 Unauthorized",
+      "404 Not Found"
+    ],
+    "right_answer": "403 Forbidden",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Клиент обратился к URI, для которого сервер не нашёл соответствующего ресурса. Какой HTTP-статус следует вернуть?",
+    "answers": [
+      "400 Bad Request",
+      "404 Not Found",
+      "410 Gone",
+      "403 Forbidden"
+    ],
+    "right_answer": "404 Not Found",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Во время обработки запроса сервер столкнулся с непредвиденной внутренней ошибкой. Какой класс HTTP-статуса используют?",
+    "answers": [
+      "504 Gateway Timeout",
+      "500 Internal Server Error",
+      "503 Service Unavailable",
+      "502 Bad Gateway"
+    ],
+    "right_answer": "500 Internal Server Error",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «программный интерфейс взаимодействия между приложениями»?",
+    "answers": [
+      "CLI",
+      "SDK",
+      "API",
+      "RPC"
+    ],
+    "right_answer": "API",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «архитектурный стиль API, использующий ресурсы и HTTP-методы».",
+    "answers": [
+      "REST",
+      "SOAP",
+      "GraphQL",
+      "gRPC"
+    ],
+    "right_answer": "REST",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «формат обмена данными, основанный на парах ключ-значение»?",
+    "answers": [
+      "Protocol Buffers",
+      "YAML",
+      "JSON",
+      "XML"
+    ],
+    "right_answer": "JSON",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «формат обмена данными с разметкой тегами»?",
+    "answers": [
+      "YAML",
+      "JSON",
+      "HTML",
+      "XML"
+    ],
+    "right_answer": "XML",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «описание контракта REST API в стандартном формате»?",
+    "answers": [
+      "OpenAPI",
+      "JSON Schema",
+      "RAML",
+      "AsyncAPI"
+    ],
+    "right_answer": "OpenAPI",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «спецификация, определяющая структуру запроса и ответа API».",
+    "answers": [
+      "Спецификация OpenAPI",
+      "API endpoint",
+      "JSON Schema",
+      "Контракт API"
+    ],
+    "right_answer": "Контракт API",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «способ группировки API-эндпоинтов по версиям»?",
+    "answers": [
+      "Депрекация API",
+      "Семантическое версионирование",
+      "Обратная совместимость API",
+      "Версионирование API"
+    ],
+    "right_answer": "Версионирование API",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «параметр URL, указывающий конкретный ресурс»?",
+    "answers": [
+      "Query-параметр",
+      "Тело запроса",
+      "HTTP-заголовок",
+      "Параметр пути"
+    ],
+    "right_answer": "Параметр пути",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «параметр запроса, передаваемый после знака вопроса в URL»?",
+    "answers": [
+      "Query-параметр",
+      "HTTP-заголовок",
+      "Параметр пути",
+      "Тело запроса"
+    ],
+    "right_answer": "Query-параметр",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «часть HTTP-запроса, содержащая метаданные».",
+    "answers": [
+      "Query-параметр",
+      "Параметр пути",
+      "HTTP-заголовок",
+      "Тело запроса"
+    ],
+    "right_answer": "HTTP-заголовок",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «часть HTTP-запроса, содержащая передаваемые данные»?",
+    "answers": [
+      "Тело запроса",
+      "Параметр пути",
+      "Query-параметр",
+      "HTTP-заголовок"
+    ],
+    "right_answer": "Тело запроса",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «механизм проверки личности клиента или пользователя»?",
+    "answers": [
+      "Аудит доступа",
+      "Аутентификация",
+      "Авторизация",
+      "Идентификация"
+    ],
+    "right_answer": "Аутентификация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «проверка разрешений аутентифицированного пользователя»?",
+    "answers": [
+      "Аудит доступа",
+      "Авторизация",
+      "Идентификация",
+      "Аутентификация"
+    ],
+    "right_answer": "Авторизация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Сервер выдаёт подписанный токен с утверждениями о пользователе, сроком действия и подписью, которую можно проверить без хранения сессии на сервере. Какой формат токена используется?",
+    "answers": [
+      "SAML assertion",
+      "Opaque access token",
+      "Идентификатор сессии",
+      "JWT"
+    ],
+    "right_answer": "JWT",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «протокол делегированной авторизации»?",
+    "answers": [
+      "OpenID Connect",
+      "SAML 2.0",
+      "JWT",
+      "OAuth 2.0"
+    ],
+    "right_answer": "OAuth 2.0",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как называется одностороннее криптографическое преобразование пароля перед его сохранением в базе данных?",
+    "answers": [
+      "Кодирование паролей",
+      "Шифрование паролей",
+      "Хеширование паролей",
+      "Подписание паролей"
+    ],
+    "right_answer": "Хеширование паролей",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «случайное значение, добавляемое перед хешированием пароля»?",
+    "answers": [
+      "Pepper",
+      "Соль",
+      "Nonce",
+      "Вектор инициализации (IV)"
+    ],
+    "right_answer": "Соль",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «хранилище для данных, организованных в таблицы со связями».",
+    "answers": [
+      "Реляционная база данных",
+      "Документная база данных",
+      "Ключ-значение хранилище",
+      "Графовая база данных"
+    ],
+    "right_answer": "Реляционная база данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «язык запросов к реляционным базам данных»?",
+    "answers": [
+      "NoSQL",
+      "PL/SQL",
+      "SQL",
+      "T-SQL"
+    ],
+    "right_answer": "SQL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой SQL-оператор выбирает данные из таблицы?",
+    "answers": [
+      "INSERT",
+      "DELETE",
+      "SELECT",
+      "UPDATE"
+    ],
+    "right_answer": "SELECT",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой SQL-оператор добавляет новую строку?",
+    "answers": [
+      "SELECT",
+      "UPDATE",
+      "INSERT",
+      "DELETE"
+    ],
+    "right_answer": "INSERT",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой SQL-оператор изменяет существующие строки?",
+    "answers": [
+      "INSERT",
+      "DELETE",
+      "UPDATE",
+      "SELECT"
+    ],
+    "right_answer": "UPDATE",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой SQL-оператор удаляет строки?",
+    "answers": [
+      "UPDATE",
+      "TRUNCATE",
+      "DROP",
+      "DELETE"
+    ],
+    "right_answer": "DELETE",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «условие фильтрации строк в SQL-запросе»?",
+    "answers": [
+      "ON",
+      "GROUP BY",
+      "HAVING",
+      "WHERE"
+    ],
+    "right_answer": "WHERE",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «объединение данных из нескольких таблиц по условию»?",
+    "answers": [
+      "UNION",
+      "JOIN",
+      "CROSS JOIN",
+      "WHERE"
+    ],
+    "right_answer": "JOIN",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «уникальный идентификатор строки таблицы».",
+    "answers": [
+      "Составной ключ",
+      "Первичный ключ",
+      "Уникальное ограничение",
+      "Внешний ключ"
+    ],
+    "right_answer": "Первичный ключ",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «поле, ссылающееся на ключ другой таблицы»?",
+    "answers": [
+      "Естественный ключ",
+      "Внешний ключ",
+      "Уникальное ограничение",
+      "Первичный ключ"
+    ],
+    "right_answer": "Внешний ключ",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Часто используемый запрос фильтрует строки по полю, но без дополнительной структуры вынужден просматривать слишком много записей. Какой объект БД может ускорить такой поиск?",
+    "answers": [
+      "Представление (View)",
+      "Индекс базы данных",
+      "Материализованное представление",
+      "Партиция"
+    ],
+    "right_answer": "Индекс базы данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Несколько SQL-операций должны выполниться как единое целое: либо все изменения фиксируются, либо ни одно. Как называется такая группа операций?",
+    "answers": [
+      "Savepoint",
+      "ROLLBACK",
+      "Транзакция",
+      "COMMIT"
+    ],
+    "right_answer": "Транзакция",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое свойство ACID гарантирует, что все операции транзакции выполняются целиком или не выполняются вовсе?",
+    "answers": [
+      "Согласованность (Consistency)",
+      "Долговечность (Durability)",
+      "Изолированность (Isolation)",
+      "Атомарность (Atomicity)"
+    ],
+    "right_answer": "Атомарность (Atomicity)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое свойство ACID гарантирует, что транзакция переводит базу данных из одного корректного состояния в другое, сохраняя ограничения целостности?",
+    "answers": [
+      "Изолированность (Isolation)",
+      "Согласованность (Consistency)",
+      "Долговечность (Durability)",
+      "Атомарность (Atomicity)"
+    ],
+    "right_answer": "Согласованность (Consistency)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое свойство ACID описывает изоляцию параллельно выполняющихся транзакций друг от друга в соответствии с выбранным уровнем изоляции?",
+    "answers": [
+      "Согласованность (Consistency)",
+      "Долговечность (Durability)",
+      "Изолированность (Isolation)",
+      "Атомарность (Atomicity)"
+    ],
+    "right_answer": "Изолированность (Isolation)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое свойство ACID гарантирует сохранность подтверждённых изменений даже после сбоя системы?",
+    "answers": [
+      "Атомарность (Atomicity)",
+      "Согласованность (Consistency)",
+      "Изолированность (Isolation)",
+      "Долговечность (Durability)"
+    ],
+    "right_answer": "Долговечность (Durability)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Данные автоматически копируются с одного узла базы данных на другой, чтобы повысить доступность и распределить чтение. Как называется этот механизм?",
+    "answers": [
+      "Кластеризация",
+      "Репликация",
+      "Шардирование",
+      "Failover"
+    ],
+    "right_answer": "Репликация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Большую таблицу распределяют по нескольким узлам по ключу, чтобы горизонтально масштабировать хранение и обработку. Как называется подход?",
+    "answers": [
+      "Федерация баз данных",
+      "Шардирование",
+      "Партиционирование",
+      "Репликация"
+    ],
+    "right_answer": "Шардирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Часто запрашиваемые результаты временно сохраняют в более быстром хранилище, чтобы сократить нагрузку на основную БД. Как называется техника?",
+    "answers": [
+      "Пулинг соединений",
+      "Материализованное представление",
+      "Кэширование",
+      "Буферизация"
+    ],
+    "right_answer": "Кэширование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «популярное хранилище данных в памяти для кэширования»?",
+    "answers": [
+      "Ehcache",
+      "Hazelcast",
+      "Redis",
+      "Memcached"
+    ],
+    "right_answer": "Redis",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «система управления реляционными базами данных с открытым исходным кодом».",
+    "answers": [
+      "MariaDB",
+      "MySQL",
+      "PostgreSQL",
+      "SQLite"
+    ],
+    "right_answer": "PostgreSQL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «популярная реляционная СУБД»?",
+    "answers": [
+      "MySQL",
+      "SQLite",
+      "MariaDB",
+      "PostgreSQL"
+    ],
+    "right_answer": "MySQL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «база данных, в которой данные хранятся в виде документов»?",
+    "answers": [
+      "Документная база данных",
+      "Колоночная база данных",
+      "Ключ-значение хранилище",
+      "Графовая база данных"
+    ],
+    "right_answer": "Документная база данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «популярная документная база данных»?",
+    "answers": [
+      "MongoDB",
+      "Elasticsearch",
+      "CouchDB",
+      "Firestore"
+    ],
+    "right_answer": "MongoDB",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «подход хранения данных без обязательной фиксированной схемы таблиц».",
+    "answers": [
+      "Ключ-значение модель",
+      "NewSQL",
+      "Реляционная модель",
+      "NoSQL"
+    ],
+    "right_answer": "NoSQL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «язык определения структуры таблиц и ограничений в SQL»?",
+    "answers": [
+      "TCL",
+      "DDL",
+      "DML",
+      "DCL"
+    ],
+    "right_answer": "DDL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «язык управления содержимым таблиц в SQL»?",
+    "answers": [
+      "TCL",
+      "DDL",
+      "DML",
+      "DCL"
+    ],
+    "right_answer": "DML",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «процесс приведения структуры базы данных к нормальным формам»?",
+    "answers": [
+      "Шардирование",
+      "Миграция схемы",
+      "Нормализация",
+      "Денормализация"
+    ],
+    "right_answer": "Нормализация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «механизм контроля изменений схемы базы данных».",
+    "answers": [
+      "Seed-данные",
+      "Версионирование API",
+      "Миграции базы данных",
+      "Оптимизация запросов"
+    ],
+    "right_answer": "Миграции базы данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «программа, принимающая HTTP-запросы и передающая их приложению»?",
+    "answers": [
+      "API Gateway",
+      "Reverse proxy",
+      "Application server",
+      "Веб-сервер"
+    ],
+    "right_answer": "Веб-сервер",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «серверное приложение, выполняющее бизнес-логику»?",
+    "answers": [
+      "Backend-сервис",
+      "API Gateway",
+      "Веб-сервер",
+      "Worker"
+    ],
+    "right_answer": "Backend-сервис",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Клиент обращается к единой точке входа, которая маршрутизирует запросы к нужным микросервисам и может выполнять общие поперечные функции. Какой компонент используется?",
+    "answers": [
+      "Reverse proxy",
+      "Service mesh",
+      "Балансировщик нагрузки",
+      "API Gateway"
+    ],
+    "right_answer": "API Gateway",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «архитектура приложения, разбитого на небольшие независимо развёртываемые сервисы».",
+    "answers": [
+      "Монолит",
+      "Сервисно-ориентированная архитектура (SOA)",
+      "Модульный монолит",
+      "Микросервисная архитектура"
+    ],
+    "right_answer": "Микросервисная архитектура",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «архитектура, в которой приложение развёртывается как единое целое»?",
+    "answers": [
+      "Serverless-архитектура",
+      "Монолит",
+      "Модульный монолит",
+      "Микросервисная архитектура"
+    ],
+    "right_answer": "Монолит",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Сервис передаёт событие в промежуточную систему, чтобы другой сервис обработал его асинхронно и независимо от времени выполнения. Какой механизм взаимодействия применяется?",
+    "answers": [
+      "Event bus",
+      "Синхронный RPC",
+      "Очередь сообщений",
+      "Publish/Subscribe"
+    ],
+    "right_answer": "Очередь сообщений",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «брокер сообщений, поддерживающий очереди и маршрутизацию»?",
+    "answers": [
+      "ActiveMQ",
+      "Apache Kafka",
+      "NATS",
+      "RabbitMQ"
+    ],
+    "right_answer": "RabbitMQ",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «распределённая платформа потоковой передачи событий».",
+    "answers": [
+      "Apache Pulsar",
+      "RabbitMQ",
+      "Redpanda",
+      "Apache Kafka"
+    ],
+    "right_answer": "Apache Kafka",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «обработка задачи вне основного HTTP-запроса»?",
+    "answers": [
+      "Запланированная задача",
+      "Синхронный обработчик запроса",
+      "Фоновая задача",
+      "Периодический cron job"
+    ],
+    "right_answer": "Фоновая задача",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «выполнение задач по расписанию»?",
+    "answers": [
+      "Планировщик задач",
+      "Worker",
+      "Cron job",
+      "Очередь сообщений"
+    ],
+    "right_answer": "Планировщик задач",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «повторный запрос операции после временной ошибки»?",
+    "answers": [
+      "Тайм-аут",
+      "Повторная попытка",
+      "Circuit breaker",
+      "Экспоненциальная задержка"
+    ],
+    "right_answer": "Повторная попытка",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как называется стратегия повторных попыток, при которой интервал ожидания после каждой ошибки увеличивается, обычно с удвоением до заданного предела?",
+    "answers": [
+      "Случайный jitter",
+      "Фиксированный интервал",
+      "Линейная задержка",
+      "Экспоненциальная задержка"
+    ],
+    "right_answer": "Экспоненциальная задержка",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "После тайм-аута клиент повторяет запрос на создание платежа, передавая тот же уникальный ключ, чтобы сервер не создал второй платёж. Как называется этот ключ?",
+    "answers": [
+      "Correlation ID",
+      "Идентификатор транзакции",
+      "Ключ идемпотентности (Idempotency Key)",
+      "Идемпотентность"
+    ],
+    "right_answer": "Ключ идемпотентности (Idempotency Key)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Повторный вызов операции с теми же параметрами после первого успешного выполнения не меняет итоговое состояние сверх результата первого вызова. Как называется это свойство?",
+    "answers": [
+      "Ключ идемпотентности (Idempotency Key)",
+      "At-least-once delivery",
+      "Повторная попытка",
+      "Идемпотентность"
+    ],
+    "right_answer": "Идемпотентность",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "API ограничивает число запросов одного клиента за определённый интервал, чтобы защититься от перегрузки и злоупотребления. Как называется механизм?",
+    "answers": [
+      "Квотирование",
+      "Throttling",
+      "Rate limiting",
+      "Балансировка нагрузки"
+    ],
+    "right_answer": "Rate limiting",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «механизм распределения входящих запросов между серверами».",
+    "answers": [
+      "Rate limiting",
+      "Балансировка нагрузки",
+      "Service discovery",
+      "Reverse proxy"
+    ],
+    "right_answer": "Балансировка нагрузки",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «промежуточный компонент, который обрабатывает запрос до или после основного обработчика»?",
+    "answers": [
+      "Controller",
+      "Interceptor",
+      "Middleware",
+      "Filter"
+    ],
+    "right_answer": "Middleware",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «набор правил проверки входных данных API»?",
+    "answers": [
+      "Нормализация данных",
+      "Валидация входных данных",
+      "Санитизация данных",
+      "Сериализация"
+    ],
+    "right_answer": "Валидация входных данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «преобразование данных в формат для передачи клиенту»?",
+    "answers": [
+      "Сериализация",
+      "Парсинг",
+      "Десериализация",
+      "Кодирование"
+    ],
+    "right_answer": "Сериализация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «восстановление объекта из переданного формата данных».",
+    "answers": [
+      "Десериализация",
+      "Декодирование",
+      "Сериализация",
+      "Парсинг"
+    ],
+    "right_answer": "Десериализация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «компонент приложения, отвечающий за хранение и выдачу данных»?",
+    "answers": [
+      "Слой доступа к данным",
+      "DAO",
+      "Repository",
+      "ORM"
+    ],
+    "right_answer": "Слой доступа к данным",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «объектно-реляционное отображение»?",
+    "answers": [
+      "DAO",
+      "ORM",
+      "Repository",
+      "Active Record"
+    ],
+    "right_answer": "ORM",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «популярная ORM для Python»?",
+    "answers": [
+      "Django ORM",
+      "Peewee",
+      "Tortoise ORM",
+      "SQLAlchemy"
+    ],
+    "right_answer": "SQLAlchemy",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как называется архитектурный паттерн, который предоставляет слой-коллекцию для доступа к объектам доменной модели и скрывает детали хранения?",
+    "answers": [
+      "Data Mapper",
+      "Active Record",
+      "Паттерн DAO",
+      "Паттерн Repository"
+    ],
+    "right_answer": "Паттерн Repository",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какое понятие описано в формулировке: «процесс записи событий приложения для последующего анализа»?",
+    "answers": [
+      "Логирование",
+      "Распределённая трассировка",
+      "Сбор метрик",
+      "Аудит действий"
+    ],
+    "right_answer": "Логирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Какой термин соответствует описанию: «мониторинг числовых показателей сервиса»?",
+    "answers": [
+      "Логи",
+      "Трассировки",
+      "События",
+      "Метрики"
+    ],
+    "right_answer": "Метрики",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Как в профессиональной терминологии называется следующее: «показатель времени обработки одного запроса»?",
+    "answers": [
+      "Задержка",
+      "Пропускная способность",
+      "Доступность",
+      "Частота ошибок"
+    ],
+    "right_answer": "Задержка",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Выберите термин, которому соответствует определение: «количество запросов, обработанных за единицу времени».",
+    "answers": [
+      "Пропускная способность",
+      "Параллелизм",
+      "Задержка",
+      "Частота запросов"
+    ],
+    "right_answer": "Пропускная способность",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "Backend",
+    "question_text": "Оркестратор должен убедиться, что приложение запущено и готово принимать пользовательский трафик, прежде чем направлять на него запросы. Как называется такая проверка?",
+    "answers": [
+      "Startup probe",
+      "Проверка работоспособности",
+      "Проверка готовности",
+      "Health check"
+    ],
+    "right_answer": "Проверка готовности",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  }
+]
