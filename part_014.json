@@ -1,0 +1,1584 @@
+[
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «ключевое слово для запрета переопределения виртуальной функции»?",
+    "answers": [
+      "final",
+      "override",
+      "Абстрактный класс",
+      "= 0"
+    ],
+    "right_answer": "final",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «ключевое слово для указания переопределения виртуальной функции»?",
+    "answers": [
+      "override",
+      "final",
+      "= 0",
+      "Абстрактный класс"
+    ],
+    "right_answer": "override",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Нужно написать алгоритм, который работает с разными типами, а конкретный тип подставляется компилятором при инстанцировании. Какой механизм C++ используется?",
+    "answers": [
+      "Шаблоны",
+      "Функция-шаблон",
+      "Класс-шаблон",
+      "STL"
+    ],
+    "right_answer": "Шаблоны",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «шаблонная функция»?",
+    "answers": [
+      "Шаблоны",
+      "Функция-шаблон",
+      "Класс-шаблон",
+      "STL"
+    ],
+    "right_answer": "Функция-шаблон",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «шаблонный класс»?",
+    "answers": [
+      "Класс-шаблон",
+      "Функция-шаблон",
+      "STL",
+      "Шаблоны"
+    ],
+    "right_answer": "Класс-шаблон",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «стандартная библиотека контейнеров и алгоритмов C++»?",
+    "answers": [
+      "STL",
+      "Шаблоны",
+      "Функция-шаблон",
+      "Класс-шаблон"
+    ],
+    "right_answer": "STL",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Приложение хранит динамическую последовательность элементов, часто обращается к ним по индексу и добавляет элементы в конец. Какой контейнер STL подходит?",
+    "answers": [
+      "std::map",
+      "std::list",
+      "std::vector",
+      "std::set"
+    ],
+    "right_answer": "std::vector",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой контейнер STL хранит элементы в виде связанного списка?",
+    "answers": [
+      "std::set",
+      "std::list",
+      "std::vector",
+      "std::map"
+    ],
+    "right_answer": "std::list",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой контейнер STL хранит уникальные отсортированные ключи?",
+    "answers": [
+      "std::vector",
+      "std::set",
+      "std::map",
+      "std::list"
+    ],
+    "right_answer": "std::set",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой контейнер STL хранит пары ключ-значение с уникальными ключами?",
+    "answers": [
+      "std::deque",
+      "std::map",
+      "std::list",
+      "std::set"
+    ],
+    "right_answer": "std::map",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Приложению нужна последовательность, которая поддерживает эффективную вставку и удаление как с начала, так и с конца. Какой контейнер STL подходит?",
+    "answers": [
+      "std::map",
+      "std::string",
+      "std::deque",
+      "std::set"
+    ],
+    "right_answer": "std::deque",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «последовательность символов в стандартной библиотеке C++»?",
+    "answers": [
+      "std::string",
+      "std::deque",
+      "std::queue",
+      "std::map"
+    ],
+    "right_answer": "std::string",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой контейнер STL реализует очередь с доступом FIFO?",
+    "answers": [
+      "std::string",
+      "std::queue",
+      "std::stack",
+      "std::deque"
+    ],
+    "right_answer": "std::queue",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой контейнер STL реализует стек с доступом LIFO?",
+    "answers": [
+      "std::stack",
+      "std::string",
+      "std::sort",
+      "std::queue"
+    ],
+    "right_answer": "std::stack",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Выберите термин, которому соответствует определение: «алгоритм STL для сортировки диапазона».",
+    "answers": [
+      "std::binary_search",
+      "std::queue",
+      "std::stack",
+      "std::sort"
+    ],
+    "right_answer": "std::sort",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Коллекция отсортирована, и нужно найти элемент за логарифмическое число сравнений с помощью алгоритма стандартной библиотеки. Какой алгоритм подходит?",
+    "answers": [
+      "std::sort",
+      "std::stack",
+      "begin()",
+      "std::binary_search"
+    ],
+    "right_answer": "std::binary_search",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «итератор, указывающий на начало диапазона контейнера»?",
+    "answers": [
+      "end()",
+      "std::binary_search",
+      "begin()",
+      "std::sort"
+    ],
+    "right_answer": "begin()",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «итератор, указывающий за последний элемент контейнера»?",
+    "answers": [
+      "std::binary_search",
+      "Полуинтервал [begin, end)",
+      "end()",
+      "begin()"
+    ],
+    "right_answer": "end()",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Итераторы диапазона указывают на первый элемент и позицию сразу после последнего элемента; такой диапазон не включает конечную позицию. Как называют эту договорённость?",
+    "answers": [
+      "end()",
+      "std::binary_search",
+      "Полуинтервал [begin, end)",
+      "begin()"
+    ],
+    "right_answer": "Полуинтервал [begin, end)",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Функция сообщает об ошибочной ситуации с помощью throw, а вызывающий код обрабатывает её блоком catch. Какой механизм языка используется?",
+    "answers": [
+      "try",
+      "catch",
+      "throw",
+      "Исключения"
+    ],
+    "right_answer": "Исключения",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой блок используется для перехвата исключения в C++?",
+    "answers": [
+      "Исключения",
+      "throw",
+      "catch",
+      "try"
+    ],
+    "right_answer": "catch",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой блок используется для кода, который может выбросить исключение?",
+    "answers": [
+      "throw",
+      "catch",
+      "Исключения",
+      "try"
+    ],
+    "right_answer": "try",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое ключевое слово выбрасывает исключение?",
+    "answers": [
+      "Исключения",
+      "try",
+      "throw",
+      "catch"
+    ],
+    "right_answer": "throw",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «область видимости, позволяющая группировать имена и типы»?",
+    "answers": [
+      "namespace",
+      "<iostream>",
+      "Пространство имён",
+      "#include"
+    ],
+    "right_answer": "Пространство имён",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое ключевое слово объявляет пространство имён?",
+    "answers": [
+      "#include",
+      "namespace",
+      "Пространство имён",
+      "<iostream>"
+    ],
+    "right_answer": "namespace",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «директива подключения заголовочного файла»?",
+    "answers": [
+      "<iostream>",
+      "Пространство имён",
+      "namespace",
+      "#include"
+    ],
+    "right_answer": "#include",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой стандартный заголовок предоставляет std::cout?",
+    "answers": [
+      "<iostream>",
+      "namespace",
+      "#include",
+      "std::cout"
+    ],
+    "right_answer": "<iostream>",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «стандартный поток вывода в C++»?",
+    "answers": [
+      "<iostream>",
+      "std::cout",
+      "#include",
+      "std::cin"
+    ],
+    "right_answer": "std::cout",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «стандартный поток ввода в C++»?",
+    "answers": [
+      "std::cin",
+      "<iostream>",
+      "std::cerr",
+      "std::cout"
+    ],
+    "right_answer": "std::cin",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «поток вывода ошибок»?",
+    "answers": [
+      "std::cerr",
+      "std::stoi",
+      "std::cin",
+      "std::cout"
+    ],
+    "right_answer": "std::cerr",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Строка содержит запись целого числа, и разработчик преобразует её в int стандартной функцией библиотеки. Какую функцию можно использовать?",
+    "answers": [
+      "std::stoi",
+      "std::cerr",
+      "std::cout",
+      "std::cin"
+    ],
+    "right_answer": "std::stoi",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «механизм разделения объявления и реализации класса»?",
+    "answers": [
+      "Разделение интерфейса и реализации",
+      "Транслируемая единица",
+      "Препроцессирование",
+      "Компилятор"
+    ],
+    "right_answer": "Разделение интерфейса и реализации",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «единица компиляции C++»?",
+    "answers": [
+      "Компилятор",
+      "Препроцессирование",
+      "Разделение интерфейса и реализации",
+      "Транслируемая единица"
+    ],
+    "right_answer": "Транслируемая единица",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «процесс предварительной обработки директив перед компиляцией»?",
+    "answers": [
+      "Транслируемая единица",
+      "Компилятор",
+      "Препроцессирование",
+      "Разделение интерфейса и реализации"
+    ],
+    "right_answer": "Препроцессирование",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как называется программа, которая переводит исходный код C++ в объектный код или промежуточное представление для дальнейшей сборки?",
+    "answers": [
+      "Препроцессирование",
+      "Компоновка",
+      "Транслируемая единица",
+      "Компилятор"
+    ],
+    "right_answer": "Компилятор",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "После компиляции объектные файлы и библиотеки нужно объединить в исполняемый файл. Как называется этот этап сборки?",
+    "answers": [
+      "Компилятор",
+      "Компоновка",
+      "Препроцессирование",
+      "Ошибка компиляции"
+    ],
+    "right_answer": "Компоновка",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какой термин соответствует описанию: «ошибка, возникающая при нарушении правил языка до запуска программы»?",
+    "answers": [
+      "Ошибка компиляции",
+      "Ошибка времени выполнения",
+      "Компилятор",
+      "Компоновка"
+    ],
+    "right_answer": "Ошибка компиляции",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Как в профессиональной терминологии называется следующее: «ошибка, возникающая во время выполнения программы»?",
+    "answers": [
+      "Компоновка",
+      "Поведение, для которого стандарт не задаёт требований",
+      "Ошибка компиляции",
+      "Ошибка времени выполнения"
+    ],
+    "right_answer": "Ошибка времени выполнения",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Программа выполняет операцию, результат которой стандарт C++ не определяет, поэтому компилятор может вести себя непредсказуемо. Как называется такое поведение?",
+    "answers": [
+      "Ошибка компиляции",
+      "Компоновка",
+      "Ошибка времени выполнения",
+      "Поведение, для которого стандарт не задаёт требований"
+    ],
+    "right_answer": "Поведение, для которого стандарт не задаёт требований",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Какое понятие описано в формулировке: «механизм, который позволяет перемещать ресурсы вместо копирования»?",
+    "answers": [
+      "std::shared_ptr",
+      "Семантика перемещения",
+      "Поведение, для которого стандарт не задаёт требований",
+      "std::unique_ptr"
+    ],
+    "right_answer": "Семантика перемещения",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Указатель должен единолично владеть динамическим объектом и автоматически освободить его при выходе из области видимости. Какой smart pointer подходит?",
+    "answers": [
+      "std::unique_ptr",
+      "std::shared_ptr",
+      "Поведение, для которого стандарт не задаёт требований",
+      "Семантика перемещения"
+    ],
+    "right_answer": "std::unique_ptr",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "С++",
+    "question_text": "Несколько владельцев должны совместно управлять временем жизни одного объекта с помощью счётчика сильных ссылок. Какой smart pointer используют?",
+    "answers": [
+      "Семантика перемещения",
+      "Поведение, для которого стандарт не задаёт требований",
+      "std::unique_ptr",
+      "std::shared_ptr"
+    ],
+    "right_answer": "std::shared_ptr",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какова основная задача инженера искусственного интеллекта?",
+    "answers": [
+      "Создание, интеграция и эксплуатация систем на основе ИИ",
+      "Глубокое обучение",
+      "Машинное обучение",
+      "Нейронная сеть"
+    ],
+    "right_answer": "Создание, интеграция и эксплуатация систем на основе ИИ",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «область ИИ, в которой модели обучаются на данных»?",
+    "answers": [
+      "Машинное обучение",
+      "Глубокое обучение",
+      "Создание, интеграция и эксплуатация систем на основе ИИ",
+      "Нейронная сеть"
+    ],
+    "right_answer": "Машинное обучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «обучение нейронной сети с большим числом слоёв»?",
+    "answers": [
+      "Нейронная сеть",
+      "Глубокое обучение",
+      "Создание, интеграция и эксплуатация систем на основе ИИ",
+      "Машинное обучение"
+    ],
+    "right_answer": "Глубокое обучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «вычислительная структура из связанных искусственных нейронов».",
+    "answers": [
+      "Машинное обучение",
+      "Обучающая выборка",
+      "Нейронная сеть",
+      "Глубокое обучение"
+    ],
+    "right_answer": "Нейронная сеть",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «набор данных, используемый для обучения модели»?",
+    "answers": [
+      "Обучение",
+      "Глубокое обучение",
+      "Обучающая выборка",
+      "Нейронная сеть"
+    ],
+    "right_answer": "Обучающая выборка",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «процесс настройки параметров модели на обучающих данных»?",
+    "answers": [
+      "Нейронная сеть",
+      "Inference",
+      "Обучение",
+      "Обучающая выборка"
+    ],
+    "right_answer": "Обучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «процесс использования обученной модели для получения ответа»?",
+    "answers": [
+      "Обучение",
+      "Inference",
+      "Признак",
+      "Обучающая выборка"
+    ],
+    "right_answer": "Inference",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «входная характеристика, подаваемая модели».",
+    "answers": [
+      "Признак",
+      "Обучение",
+      "Целевая переменная",
+      "Inference"
+    ],
+    "right_answer": "Признак",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «целевое значение, которое модель должна предсказать»?",
+    "answers": [
+      "Признак",
+      "Вес",
+      "Целевая переменная",
+      "Inference"
+    ],
+    "right_answer": "Целевая переменная",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «параметр модели, который настраивается в ходе обучения»?",
+    "answers": [
+      "Вес",
+      "Целевая переменная",
+      "Функция потерь",
+      "Признак"
+    ],
+    "right_answer": "Вес",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «функция, измеряющая ошибку предсказаний модели»?",
+    "answers": [
+      "Градиентный спуск",
+      "Функция потерь",
+      "Вес",
+      "Целевая переменная"
+    ],
+    "right_answer": "Функция потерь",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «алгоритм обновления параметров модели по градиенту функции потерь».",
+    "answers": [
+      "Градиентный спуск",
+      "Learning rate",
+      "Вес",
+      "Функция потерь"
+    ],
+    "right_answer": "Градиентный спуск",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «скорость обновления весов при обучении»?",
+    "answers": [
+      "Функция потерь",
+      "Градиентный спуск",
+      "Learning rate",
+      "Переобучение"
+    ],
+    "right_answer": "Learning rate",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Метрика на обучающей выборке продолжает улучшаться, но качество на новых данных ухудшается из-за запоминания частных примеров. Как называется проблема?",
+    "answers": [
+      "Learning rate",
+      "Градиентный спуск",
+      "Недообучение",
+      "Переобучение"
+    ],
+    "right_answer": "Переобучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Модель слишком проста и показывает высокую ошибку как на обучающих, так и на тестовых данных. Как называется такая проблема?",
+    "answers": [
+      "Переобучение",
+      "Learning rate",
+      "Недообучение",
+      "Обобщение"
+    ],
+    "right_answer": "Недообучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «способность модели работать на новых, ранее не встречавшихся данных».",
+    "answers": [
+      "Learning rate",
+      "Недообучение",
+      "Обобщение",
+      "Переобучение"
+    ],
+    "right_answer": "Обобщение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «процесс преобразования исходных данных в подходящие для модели признаки»?",
+    "answers": [
+      "Предобработка данных",
+      "Токен",
+      "Токенизация",
+      "Токенизация в ID"
+    ],
+    "right_answer": "Предобработка данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Перед подачей текста в языковую модель строка разбивается на элементы словаря, которым затем сопоставляются числовые идентификаторы. Как называется первый этап?",
+    "answers": [
+      "Предобработка данных",
+      "Токен",
+      "Токенизация в ID",
+      "Токенизация"
+    ],
+    "right_answer": "Токенизация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «минимальная единица текста, обрабатываемая языковой моделью»?",
+    "answers": [
+      "Токенизация в ID",
+      "Токенизация",
+      "Токен",
+      "Предобработка данных"
+    ],
+    "right_answer": "Токен",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «отображение токена в числовой идентификатор».",
+    "answers": [
+      "Токенизация в ID",
+      "Эмбеддинг",
+      "Токен",
+      "Токенизация"
+    ],
+    "right_answer": "Токенизация в ID",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Текстовый фрагмент преобразуется моделью в плотный числовой вектор, отражающий его семантические свойства. Как называется такое представление?",
+    "answers": [
+      "Токен",
+      "Токенизация в ID",
+      "Эмбеддинг",
+      "Векторное пространство"
+    ],
+    "right_answer": "Эмбеддинг",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «пространство, в котором семантически похожие тексты имеют близкие векторы»?",
+    "answers": [
+      "Токенизация в ID",
+      "Эмбеддинг",
+      "Embedding-модель",
+      "Векторное пространство"
+    ],
+    "right_answer": "Векторное пространство",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «модель, преобразующая текст в эмбеддинги»?",
+    "answers": [
+      "Векторная база данных",
+      "Embedding-модель",
+      "Эмбеддинг",
+      "Векторное пространство"
+    ],
+    "right_answer": "Embedding-модель",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Система хранит векторы документов и поддерживает поиск ближайших по расстоянию представлений. Какой тип хранилища используется?",
+    "answers": [
+      "Векторная база данных",
+      "Векторное пространство",
+      "Embedding-модель",
+      "Векторный поиск"
+    ],
+    "right_answer": "Векторная база данных",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "По запросу система ищет в пространстве эмбеддингов фрагменты, наиболее близкие к вектору запроса. Как называется этот способ поиска?",
+    "answers": [
+      "Векторная база данных",
+      "Косинусное сходство",
+      "Векторный поиск",
+      "Embedding-модель"
+    ],
+    "right_answer": "Векторный поиск",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Нужно оценить близость двух векторов по косинусу угла между ними, а не по абсолютной длине. Какая мера сходства используется?",
+    "answers": [
+      "Векторная база данных",
+      "Embedding-модель",
+      "Векторный поиск",
+      "Косинусное сходство"
+    ],
+    "right_answer": "Косинусное сходство",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «архитектура нейросетей, лежащая в основе большинства современных LLM»?",
+    "answers": [
+      "Трансформер",
+      "Instruction-tuned model",
+      "Large Language Model",
+      "Механизм внимания"
+    ],
+    "right_answer": "Трансформер",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "В трансформере каждый токен получает взвешенную информацию от других токенов последовательности. Как называется этот механизм?",
+    "answers": [
+      "Механизм внимания",
+      "Трансформер",
+      "Large Language Model",
+      "Instruction-tuned model"
+    ],
+    "right_answer": "Механизм внимания",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как расшифровывается аббревиатура LLM в контексте современных языковых моделей?",
+    "answers": [
+      "Механизм внимания",
+      "Instruction-tuned model",
+      "Large Language Model",
+      "Трансформер"
+    ],
+    "right_answer": "Large Language Model",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как называется тип языковой модели, который дополнительно обучен следовать инструкциям и выдавать ответы в соответствии с ожидаемым форматом?",
+    "answers": [
+      "Instruction-tuned model",
+      "Base model",
+      "Embedding model",
+      "Reward model"
+    ],
+    "right_answer": "Instruction-tuned model",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «инструкция, задающая модели задачу и контекст»?",
+    "answers": [
+      "Промпт",
+      "Дообучение",
+      "Промпт-инжиниринг",
+      "PEFT"
+    ],
+    "right_answer": "Промпт",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «процесс проектирования эффективных инструкций для языковой модели».",
+    "answers": [
+      "Дообучение",
+      "Промпт",
+      "PEFT",
+      "Промпт-инжиниринг"
+    ],
+    "right_answer": "Промпт-инжиниринг",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «дополнительное обучение готовой модели на целевых примерах»?",
+    "answers": [
+      "PEFT",
+      "Промпт-инжиниринг",
+      "Промпт",
+      "Дообучение"
+    ],
+    "right_answer": "Дообучение",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «адаптация большой модели через небольшое число обучаемых параметров»?",
+    "answers": [
+      "PEFT",
+      "LoRA",
+      "Промпт-инжиниринг",
+      "Дообучение"
+    ],
+    "right_answer": "PEFT",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Для адаптации большой языковой модели обучают небольшие низкоранговые матрицы, не обновляя все исходные веса. Какая техника применяется?",
+    "answers": [
+      "LoRA",
+      "Дообучение",
+      "Instruction tuning",
+      "PEFT"
+    ],
+    "right_answer": "LoRA",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «обучение модели следовать инструкциям человека».",
+    "answers": [
+      "LoRA",
+      "PEFT",
+      "Instruction tuning",
+      "RLHF"
+    ],
+    "right_answer": "Instruction tuning",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "В обучении языковой модели ответы оцениваются на основе предпочтений людей, после чего модель оптимизируется с использованием сигнала предпочтений. Какой подход используется?",
+    "answers": [
+      "LoRA",
+      "RLHF",
+      "Instruction tuning",
+      "PEFT"
+    ],
+    "right_answer": "RLHF",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «генерация ответа языковой моделью на основе полученного контекста»?",
+    "answers": [
+      "Генерация текста",
+      "Max tokens",
+      "Temperature",
+      "Top-p"
+    ],
+    "right_answer": "Генерация текста",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Генерация должна быть более вариативной: распределение вероятностей перед выбором следующего токена сглаживается. Какой параметр декодирования регулирует это?",
+    "answers": [
+      "Max tokens",
+      "Top-p",
+      "Генерация текста",
+      "Temperature"
+    ],
+    "right_answer": "Temperature",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "При генерации сначала выбирают минимальный набор наиболее вероятных токенов, суммарная вероятность которых достигает заданного порога. Какой параметр управляет этим способом?",
+    "answers": [
+      "Temperature",
+      "Генерация текста",
+      "Max tokens",
+      "Top-p"
+    ],
+    "right_answer": "Top-p",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «ограничение генерации по максимальному количеству токенов»?",
+    "answers": [
+      "Temperature",
+      "Max tokens",
+      "Top-p",
+      "Галлюцинация"
+    ],
+    "right_answer": "Max tokens",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «ошибка модели, когда она уверенно генерирует неподтверждённые сведения»?",
+    "answers": [
+      "Temperature",
+      "Top-p",
+      "Галлюцинация",
+      "Max tokens"
+    ],
+    "right_answer": "Галлюцинация",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Приложение сначала извлекает релевантные фрагменты из внешней базы знаний, а затем передаёт их языковой модели для формирования ответа. Как называется архитектурный подход?",
+    "answers": [
+      "RAG",
+      "Augmentation",
+      "Retrieval",
+      "Retrieval-Augmented Generation"
+    ],
+    "right_answer": "RAG",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Что означает сокращение RAG?",
+    "answers": [
+      "Augmentation",
+      "RAG",
+      "Retrieval",
+      "Retrieval-Augmented Generation"
+    ],
+    "right_answer": "Retrieval-Augmented Generation",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «этап RAG, на котором система находит релевантные документы»?",
+    "answers": [
+      "RAG",
+      "Retrieval-Augmented Generation",
+      "Augmentation",
+      "Retrieval"
+    ],
+    "right_answer": "Retrieval",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «этап RAG, на котором найденные документы добавляются в запрос модели»?",
+    "answers": [
+      "Augmentation",
+      "Retrieval-Augmented Generation",
+      "Retrieval",
+      "Generation"
+    ],
+    "right_answer": "Augmentation",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «этап RAG, на котором языковая модель формирует итоговый ответ»?",
+    "answers": [
+      "Generation",
+      "Chunking",
+      "Retrieval",
+      "Augmentation"
+    ],
+    "right_answer": "Generation",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Длинный документ разбивают на небольшие смысловые фрагменты перед индексацией и поиском. Как называется этот этап подготовки данных?",
+    "answers": [
+      "Overlap",
+      "Generation",
+      "Chunking",
+      "Augmentation"
+    ],
+    "right_answer": "Chunking",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «перекрытие соседних текстовых фрагментов при нарезке»?",
+    "answers": [
+      "Метаданные",
+      "Overlap",
+      "Generation",
+      "Chunking"
+    ],
+    "right_answer": "Overlap",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «метаданные, описывающие источник, тему или раздел документа»?",
+    "answers": [
+      "Reranker",
+      "Chunking",
+      "Метаданные",
+      "Overlap"
+    ],
+    "right_answer": "Метаданные",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "После первичного поиска модель повторно оценивает найденные фрагменты и сортирует их по релевантности запросу. Как называется такой компонент?",
+    "answers": [
+      "Метаданные",
+      "Reranking",
+      "Overlap",
+      "Reranker"
+    ],
+    "right_answer": "Reranker",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «повторная сортировка найденных документов по релевантности».",
+    "answers": [
+      "Метаданные",
+      "Reranking",
+      "Reranker",
+      "Лексический поиск"
+    ],
+    "right_answer": "Reranking",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «поиск по ключевым словам, часто реализуемый через BM25»?",
+    "answers": [
+      "Reranker",
+      "Лексический поиск",
+      "Reranking",
+      "Гибридный поиск"
+    ],
+    "right_answer": "Лексический поиск",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Система объединяет полнотекстовый поиск по словам и поиск по векторной близости, чтобы использовать преимущества обоих методов. Как называется подход?",
+    "answers": [
+      "Reranking",
+      "BM25",
+      "Лексический поиск",
+      "Гибридный поиск"
+    ],
+    "right_answer": "Гибридный поиск",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Поисковый движок ранжирует документы по частоте терминов с поправкой на длину документа и редкость термина в коллекции. Какой алгоритм используется?",
+    "answers": [
+      "Reranking",
+      "BM25",
+      "Гибридный поиск",
+      "Лексический поиск"
+    ],
+    "right_answer": "BM25",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Модель ограничена максимальным числом токенов, которое она может учитывать в одном запросе вместе с ответом. Как называется этот лимит?",
+    "answers": [
+      "System prompt",
+      "Контекстное окно",
+      "Структурированный вывод",
+      "Валидация схемы"
+    ],
+    "right_answer": "Контекстное окно",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «сообщение, которое задаёт роль и общие правила поведения чат-модели»?",
+    "answers": [
+      "Структурированный вывод",
+      "Валидация схемы",
+      "Контекстное окно",
+      "System prompt"
+    ],
+    "right_answer": "System prompt",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "API должен вернуть результат в соответствии с заранее заданной структурой JSON, а не произвольный текст. Как называется такой режим ответа?",
+    "answers": [
+      "Структурированный вывод",
+      "Валидация схемы",
+      "Контекстное окно",
+      "System prompt"
+    ],
+    "right_answer": "Структурированный вывод",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «проверка ответа модели на соответствие заданной JSON-схеме»?",
+    "answers": [
+      "Структурированный вывод",
+      "Валидация схемы",
+      "System prompt",
+      "API"
+    ],
+    "right_answer": "Валидация схемы",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «интерфейс, через который приложение отправляет запросы модели».",
+    "answers": [
+      "System prompt",
+      "Валидация схемы",
+      "Структурированный вывод",
+      "API"
+    ],
+    "right_answer": "API",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «локальный инструмент запуска больших языковых моделей»?",
+    "answers": [
+      "Chat Completions API",
+      "Агент",
+      "Tool calling",
+      "Ollama"
+    ],
+    "right_answer": "Ollama",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «популярный формат API для взаимодействия с LLM-сервисом»?",
+    "answers": [
+      "Chat Completions API",
+      "Ollama",
+      "Tool calling",
+      "Агент"
+    ],
+    "right_answer": "Chat Completions API",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Модель может запросить выполнение внешней функции с именем и аргументами, после чего приложение выполняет её и возвращает результат модели. Как называется эта возможность?",
+    "answers": [
+      "Ollama",
+      "Агент",
+      "Chat Completions API",
+      "Tool calling"
+    ],
+    "right_answer": "Tool calling",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «архитектура, где LLM управляет последовательностью действий с инструментами».",
+    "answers": [
+      "Chat Completions API",
+      "Набор tools",
+      "Tool calling",
+      "Агент"
+    ],
+    "right_answer": "Агент",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «набор инструментов, доступных ИИ-агенту»?",
+    "answers": [
+      "Набор tools",
+      "Tool calling",
+      "Агент",
+      "План действий"
+    ],
+    "right_answer": "Набор tools",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «последовательность действий агента для выполнения задачи»?",
+    "answers": [
+      "Память агента",
+      "План действий",
+      "Агент",
+      "Набор tools"
+    ],
+    "right_answer": "План действий",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «память агента, сохраняющая важные сведения между шагами»?",
+    "answers": [
+      "Набор tools",
+      "Память агента",
+      "Агент",
+      "План действий"
+    ],
+    "right_answer": "Память агента",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Выберите термин, которому соответствует определение: «способ проверки качества ответов модели на наборе эталонных примеров».",
+    "answers": [
+      "Оценка модели",
+      "Accuracy",
+      "BLEU",
+      "Бенчмарк"
+    ],
+    "right_answer": "Оценка модели",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какое понятие описано в формулировке: «набор тестовых запросов и эталонных ответов для оценки модели»?",
+    "answers": [
+      "Оценка модели",
+      "Accuracy",
+      "BLEU",
+      "Бенчмарк"
+    ],
+    "right_answer": "Бенчмарк",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Какой термин соответствует описанию: «показатель доли правильных ответов классификатора»?",
+    "answers": [
+      "BLEU",
+      "Accuracy",
+      "Бенчмарк",
+      "Оценка модели"
+    ],
+    "right_answer": "Accuracy",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  },
+  {
+    "specialization": "ИИ-инженер",
+    "question_text": "Как в профессиональной терминологии называется следующее: «метрика для оценки совпадения сгенерированного текста с эталоном на основе n-грамм»?",
+    "answers": [
+      "BLEU",
+      "BERTScore",
+      "Accuracy",
+      "Бенчмарк"
+    ],
+    "right_answer": "BLEU",
+    "difficulty": 1,
+    "question_type": "single",
+    "is_active": 1
+  }
+]
